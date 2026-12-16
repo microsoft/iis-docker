@@ -9,7 +9,7 @@ RUN powershell -Command `
     $downloads = `
     @( `
         @{ `
-            uri = 'https://dotnetbinaries.blob.core.windows.net/servicemonitor/2.0.1.10/ServiceMonitor.exe'; `
+            uri = 'https://github.com/microsoft/IIS.ServiceMonitor/releases/download/v2.0.1.10/ServiceMonitor.exe'; `
             outFile = 'C:\ServiceMonitor.exe' `
         }, `
         @{ `
